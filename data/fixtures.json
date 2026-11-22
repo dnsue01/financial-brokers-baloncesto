@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21T19:27:11.120Z",
+  "updated": "2026-11-22T19:49:10.032Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -27,29 +27,55 @@
   "standings": {
     "segunda": [
       {
+        "team": "5040",
+        "name": "SPBasket Blanco",
+        "club": "227",
+        "pj": 7,
+        "g": 6,
+        "p": 1,
+        "pf": 573,
+        "pc": 486,
+        "pts": 13,
+        "crest": "data/crests/227.jpg",
+        "us": false
+      },
+      {
         "team": "4905",
         "name": "Intermodal Sea Solutions",
         "club": "203",
-        "pj": 6,
+        "pj": 7,
         "g": 5,
-        "p": 1,
-        "pf": 480,
-        "pc": 370,
-        "pts": 11,
+        "p": 2,
+        "pf": 560,
+        "pc": 452,
+        "pts": 12,
         "crest": "data/crests/203.jpg",
         "us": true
       },
       {
-        "team": "5040",
-        "name": "SPBasket Blanco",
-        "club": "227",
-        "pj": 6,
-        "g": 5,
-        "p": 1,
-        "pf": 491,
-        "pc": 406,
+        "team": "5003",
+        "name": "King's Santander U22",
+        "club": "139",
+        "pj": 7,
+        "g": 4,
+        "p": 3,
+        "pf": 576,
+        "pc": 538,
         "pts": 11,
-        "crest": "data/crests/227.jpg",
+        "crest": "data/crests/139.jpg",
+        "us": false
+      },
+      {
+        "team": "5006",
+        "name": "Daygon U50",
+        "club": "139",
+        "pj": 7,
+        "g": 4,
+        "p": 3,
+        "pf": 490,
+        "pc": 465,
+        "pts": 11,
+        "crest": "data/crests/139.jpg",
         "us": false
       },
       {
@@ -66,29 +92,16 @@
         "us": false
       },
       {
-        "team": "5003",
-        "name": "King's Santander U22",
-        "club": "139",
-        "pj": 6,
-        "g": 3,
-        "p": 3,
-        "pf": 489,
-        "pc": 465,
+        "team": "4874",
+        "name": "Castrobasket",
+        "club": "212",
+        "pj": 7,
+        "g": 2,
+        "p": 5,
+        "pf": 470,
+        "pc": 486,
         "pts": 9,
-        "crest": "data/crests/139.jpg",
-        "us": false
-      },
-      {
-        "team": "5006",
-        "name": "Daygon U50",
-        "club": "139",
-        "pj": 6,
-        "g": 3,
-        "p": 3,
-        "pf": 421,
-        "pc": 422,
-        "pts": 9,
-        "crest": "data/crests/139.jpg",
+        "crest": "data/crests/212.png",
         "us": false
       },
       {
@@ -105,28 +118,15 @@
         "us": false
       },
       {
-        "team": "4874",
-        "name": "Castrobasket",
-        "club": "212",
-        "pj": 6,
-        "g": 2,
-        "p": 4,
-        "pf": 397,
-        "pc": 399,
-        "pts": 8,
-        "crest": "data/crests/212.png",
-        "us": false
-      },
-      {
         "team": "4938",
         "name": "CB Corrales",
         "club": "128",
-        "pj": 6,
+        "pj": 7,
         "g": 1,
-        "p": 5,
-        "pf": 366,
-        "pc": 463,
-        "pts": 7,
+        "p": 6,
+        "pf": 409,
+        "pc": 532,
+        "pts": 8,
         "crest": "data/crests/128.jpg",
         "us": false
       }
@@ -146,6 +146,32 @@
         "us": false
       },
       {
+        "team": "4980",
+        "name": "Cantbasket 04",
+        "club": "6",
+        "pj": 6,
+        "g": 6,
+        "p": 0,
+        "pf": 513,
+        "pc": 394,
+        "pts": 12,
+        "crest": "data/crests/6.jpg",
+        "us": false
+      },
+      {
+        "team": "4873",
+        "name": "Castrobasket",
+        "club": "212",
+        "pj": 7,
+        "g": 5,
+        "p": 2,
+        "pf": 558,
+        "pc": 505,
+        "pts": 12,
+        "crest": "data/crests/212.png",
+        "us": false
+      },
+      {
         "team": "5004",
         "name": "Daygon",
         "club": "139",
@@ -159,41 +185,15 @@
         "us": false
       },
       {
-        "team": "4980",
-        "name": "Cantbasket 04",
-        "club": "6",
-        "pj": 5,
-        "g": 5,
-        "p": 0,
-        "pf": 402,
-        "pc": 330,
-        "pts": 10,
-        "crest": "data/crests/6.jpg",
-        "us": false
-      },
-      {
-        "team": "4873",
-        "name": "Castrobasket",
-        "club": "212",
-        "pj": 6,
-        "g": 4,
-        "p": 2,
-        "pf": 492,
-        "pc": 441,
-        "pts": 10,
-        "crest": "data/crests/212.png",
-        "us": false
-      },
-      {
         "team": "5038",
         "name": "SPBasket Rosa",
         "club": "227",
-        "pj": 6,
+        "pj": 7,
         "g": 3,
-        "p": 3,
-        "pf": 435,
-        "pc": 404,
-        "pts": 9,
+        "p": 4,
+        "pf": 499,
+        "pc": 470,
+        "pts": 10,
         "crest": "data/crests/227.jpg",
         "us": false
       },
@@ -209,6 +209,19 @@
         "pts": 9,
         "crest": "data/crests/203.jpg",
         "us": true
+      },
+      {
+        "team": "4829",
+        "name": "La Paz Torrelavega",
+        "club": "189",
+        "pj": 7,
+        "g": 1,
+        "p": 6,
+        "pf": 512,
+        "pc": 643,
+        "pts": 8,
+        "crest": "data/crests/189.jpg",
+        "us": false
       },
       {
         "team": "4747",
@@ -247,19 +260,6 @@
         "pc": 402,
         "pts": 7,
         "crest": "data/crests/187.jpg",
-        "us": false
-      },
-      {
-        "team": "4829",
-        "name": "La Paz Torrelavega",
-        "club": "189",
-        "pj": 6,
-        "g": 1,
-        "p": 5,
-        "pf": 448,
-        "pc": 532,
-        "pts": 7,
-        "crest": "data/crests/189.jpg",
         "us": false
       },
       {
@@ -482,8 +482,8 @@
       "rivalFull": "SPBASKET BLANCO",
       "rivalCrest": "data/crests/227.jpg",
       "venue": "Pabellón Numancia, Santander",
-      "res": null,
-      "score": null
+      "res": "L",
+      "score": "80-82"
     },
     {
       "id": "49483",
