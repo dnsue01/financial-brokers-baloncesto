@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T07:51:34.954Z",
+  "updated": "2026-11-28T20:17:23.404Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -27,6 +27,19 @@
   "standings": {
     "segunda": [
       {
+        "team": "4905",
+        "name": "Intermodal Sea Solutions",
+        "club": "203",
+        "pj": 8,
+        "g": 6,
+        "p": 2,
+        "pf": 630,
+        "pc": 511,
+        "pts": 14,
+        "crest": "data/crests/203.jpg",
+        "us": true
+      },
+      {
         "team": "5040",
         "name": "SPBasket Blanco",
         "club": "227",
@@ -40,17 +53,17 @@
         "us": false
       },
       {
-        "team": "4905",
-        "name": "Intermodal Sea Solutions",
-        "club": "203",
-        "pj": 7,
-        "g": 5,
-        "p": 2,
-        "pf": 560,
-        "pc": 452,
+        "team": "5006",
+        "name": "Daygon U50",
+        "club": "139",
+        "pj": 8,
+        "g": 4,
+        "p": 4,
+        "pf": 549,
+        "pc": 535,
         "pts": 12,
-        "crest": "data/crests/203.jpg",
-        "us": true
+        "crest": "data/crests/139.jpg",
+        "us": false
       },
       {
         "team": "5003",
@@ -61,19 +74,6 @@
         "p": 3,
         "pf": 576,
         "pc": 538,
-        "pts": 11,
-        "crest": "data/crests/139.jpg",
-        "us": false
-      },
-      {
-        "team": "5006",
-        "name": "Daygon U50",
-        "club": "139",
-        "pj": 7,
-        "g": 4,
-        "p": 3,
-        "pf": 490,
-        "pc": 465,
         "pts": 11,
         "crest": "data/crests/139.jpg",
         "us": false
@@ -497,8 +497,8 @@
       "rivalFull": "MAULA GASTROBAR DAYGON SANTANDER U50",
       "rivalCrest": "data/crests/139.jpg",
       "venue": "Pabellón Monte, Santander",
-      "res": null,
-      "score": null
+      "res": "W",
+      "score": "70-59"
     },
     {
       "id": "48403",
