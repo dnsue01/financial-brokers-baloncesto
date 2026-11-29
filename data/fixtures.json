@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:40:23.341Z",
+  "updated": "2026-11-29T20:40:48.140Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -27,6 +27,19 @@
   "standings": {
     "segunda": [
       {
+        "team": "5040",
+        "name": "SPBasket Blanco",
+        "club": "227",
+        "pj": 8,
+        "g": 7,
+        "p": 1,
+        "pf": 644,
+        "pc": 549,
+        "pts": 15,
+        "crest": "data/crests/227.jpg",
+        "us": false
+      },
+      {
         "team": "4905",
         "name": "Intermodal Sea Solutions",
         "club": "203",
@@ -40,16 +53,16 @@
         "us": true
       },
       {
-        "team": "5040",
-        "name": "SPBasket Blanco",
-        "club": "227",
-        "pj": 7,
-        "g": 6,
-        "p": 1,
-        "pf": 573,
-        "pc": 486,
+        "team": "5003",
+        "name": "King's Santander U22",
+        "club": "139",
+        "pj": 8,
+        "g": 5,
+        "p": 3,
+        "pf": 669,
+        "pc": 621,
         "pts": 13,
-        "crest": "data/crests/227.jpg",
+        "crest": "data/crests/139.jpg",
         "us": false
       },
       {
@@ -66,28 +79,15 @@
         "us": false
       },
       {
-        "team": "5003",
-        "name": "King's Santander U22",
-        "club": "139",
-        "pj": 7,
-        "g": 4,
-        "p": 3,
-        "pf": 576,
-        "pc": 538,
-        "pts": 11,
-        "crest": "data/crests/139.jpg",
-        "us": false
-      },
-      {
         "team": "4967",
         "name": "La Paz Torrelavega",
         "club": "189",
-        "pj": 7,
+        "pj": 8,
         "g": 4,
-        "p": 3,
-        "pf": 425,
-        "pc": 440,
-        "pts": 11,
+        "p": 4,
+        "pf": 488,
+        "pc": 511,
+        "pts": 12,
         "crest": "data/crests/189.jpg",
         "us": false
       },
@@ -121,12 +121,12 @@
         "team": "4938",
         "name": "CB Corrales",
         "club": "128",
-        "pj": 7,
+        "pj": 8,
         "g": 1,
-        "p": 6,
-        "pf": 409,
-        "pc": 532,
-        "pts": 8,
+        "p": 7,
+        "pf": 492,
+        "pc": 625,
+        "pts": 9,
         "crest": "data/crests/128.jpg",
         "us": false
       }
@@ -136,12 +136,12 @@
         "team": "4861",
         "name": "CBT Torrelavega",
         "club": "110",
-        "pj": 7,
-        "g": 6,
+        "pj": 8,
+        "g": 7,
         "p": 1,
-        "pf": 632,
-        "pc": 470,
-        "pts": 13,
+        "pf": 716,
+        "pc": 523,
+        "pts": 15,
         "crest": "data/crests/110.png",
         "us": false
       },
@@ -149,13 +149,26 @@
         "team": "4980",
         "name": "Cantbasket 04",
         "club": "6",
-        "pj": 6,
-        "g": 6,
+        "pj": 7,
+        "g": 7,
         "p": 0,
-        "pf": 513,
-        "pc": 394,
-        "pts": 12,
+        "pf": 606,
+        "pc": 423,
+        "pts": 14,
         "crest": "data/crests/6.jpg",
+        "us": false
+      },
+      {
+        "team": "4873",
+        "name": "Castrobasket",
+        "club": "212",
+        "pj": 8,
+        "g": 6,
+        "p": 2,
+        "pf": 642,
+        "pc": 579,
+        "pts": 14,
+        "crest": "data/crests/212.png",
         "us": false
       },
       {
@@ -172,17 +185,17 @@
         "us": false
       },
       {
-        "team": "4873",
-        "name": "Castrobasket",
-        "club": "212",
+        "team": "4904",
+        "name": "Financial Brokers",
+        "club": "203",
         "pj": 7,
-        "g": 5,
-        "p": 2,
-        "pf": 558,
-        "pc": 505,
-        "pts": 12,
-        "crest": "data/crests/212.png",
-        "us": false
+        "g": 4,
+        "p": 3,
+        "pf": 517,
+        "pc": 488,
+        "pts": 11,
+        "crest": "data/crests/203.jpg",
+        "us": true
       },
       {
         "team": "5038",
@@ -198,29 +211,29 @@
         "us": false
       },
       {
-        "team": "4904",
-        "name": "Financial Brokers",
-        "club": "203",
-        "pj": 6,
-        "g": 3,
-        "p": 3,
-        "pf": 431,
-        "pc": 424,
-        "pts": 9,
-        "crest": "data/crests/203.jpg",
-        "us": true
-      },
-      {
         "team": "5002",
         "name": "Colindres",
         "club": "187",
-        "pj": 6,
+        "pj": 7,
         "g": 3,
-        "p": 3,
-        "pf": 419,
-        "pc": 477,
-        "pts": 9,
+        "p": 4,
+        "pf": 448,
+        "pc": 570,
+        "pts": 10,
         "crest": "data/crests/187.jpg",
+        "us": false
+      },
+      {
+        "team": "4747",
+        "name": "Astillero",
+        "club": "172",
+        "pj": 7,
+        "g": 2,
+        "p": 5,
+        "pf": 508,
+        "pc": 567,
+        "pts": 9,
+        "crest": "data/crests/172.png",
         "us": false
       },
       {
@@ -237,28 +250,15 @@
         "us": false
       },
       {
-        "team": "4747",
-        "name": "Astillero",
-        "club": "172",
-        "pj": 6,
-        "g": 2,
-        "p": 4,
-        "pf": 444,
-        "pc": 481,
-        "pts": 8,
-        "crest": "data/crests/172.png",
-        "us": false
-      },
-      {
         "team": "4827",
         "name": "Bezana",
         "club": "190",
-        "pj": 6,
+        "pj": 7,
         "g": 1,
-        "p": 5,
-        "pf": 427,
-        "pc": 476,
-        "pts": 7,
+        "p": 6,
+        "pf": 501,
+        "pc": 560,
+        "pts": 8,
         "crest": "data/crests/190.jpg",
         "us": false
       },
@@ -266,12 +266,12 @@
         "team": "4903",
         "name": "CB Solares",
         "club": "182",
-        "pj": 6,
+        "pj": 7,
         "g": 1,
-        "p": 5,
-        "pf": 330,
-        "pc": 501,
-        "pts": 7,
+        "p": 6,
+        "pf": 383,
+        "pc": 585,
+        "pts": 8,
         "crest": "data/crests/182.jpg",
         "us": false
       }
@@ -512,8 +512,8 @@
       "rivalFull": "VENTANAS ARSAN ASTILLERO A",
       "rivalCrest": "data/crests/172.png",
       "venue": "Pabellón Ángel Fernández, El Astillero",
-      "res": null,
-      "score": null
+      "res": "W",
+      "score": "64-86"
     },
     {
       "id": "48410",
