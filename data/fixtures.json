@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:17:23.404Z",
+  "updated": "2026-11-29T07:40:23.341Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -159,6 +159,19 @@
         "us": false
       },
       {
+        "team": "5004",
+        "name": "Daygon",
+        "club": "139",
+        "pj": 7,
+        "g": 5,
+        "p": 2,
+        "pf": 558,
+        "pc": 456,
+        "pts": 12,
+        "crest": "data/crests/139.jpg",
+        "us": false
+      },
+      {
         "team": "4873",
         "name": "Castrobasket",
         "club": "212",
@@ -169,19 +182,6 @@
         "pc": 505,
         "pts": 12,
         "crest": "data/crests/212.png",
-        "us": false
-      },
-      {
-        "team": "5004",
-        "name": "Daygon",
-        "club": "139",
-        "pj": 6,
-        "g": 4,
-        "p": 2,
-        "pf": 476,
-        "pc": 400,
-        "pts": 10,
-        "crest": "data/crests/139.jpg",
         "us": false
       },
       {
@@ -224,6 +224,19 @@
         "us": false
       },
       {
+        "team": "4829",
+        "name": "La Paz Torrelavega",
+        "club": "189",
+        "pj": 8,
+        "g": 1,
+        "p": 7,
+        "pf": 568,
+        "pc": 725,
+        "pts": 9,
+        "crest": "data/crests/189.jpg",
+        "us": false
+      },
+      {
         "team": "4747",
         "name": "Astillero",
         "club": "172",
@@ -234,19 +247,6 @@
         "pc": 481,
         "pts": 8,
         "crest": "data/crests/172.png",
-        "us": false
-      },
-      {
-        "team": "4829",
-        "name": "La Paz Torrelavega",
-        "club": "189",
-        "pj": 7,
-        "g": 1,
-        "p": 6,
-        "pf": 512,
-        "pc": 643,
-        "pts": 8,
-        "crest": "data/crests/189.jpg",
         "us": false
       },
       {
