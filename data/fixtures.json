@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:40:48.140Z",
+  "updated": "2026-12-04T08:01:37.957Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -516,6 +516,21 @@
       "score": "64-86"
     },
     {
+      "id": "49484",
+      "season": "2026/27",
+      "team": "segunda",
+      "matchday": 9,
+      "date": "2026-12-12T16:15",
+      "timeKnown": true,
+      "home": false,
+      "rival": "CB Corrales",
+      "rivalFull": "TREFILERIAS QUIJANO C.B. CORRALES",
+      "rivalCrest": "data/crests/128.jpg",
+      "venue": "Pabellón Los Corrales, Los Corrales de Buelna",
+      "res": null,
+      "score": null
+    },
+    {
       "id": "48410",
       "season": "2026/27",
       "team": "primera",
@@ -527,21 +542,6 @@
       "rivalFull": "CANTBASKET04",
       "rivalCrest": "data/crests/6.jpg",
       "venue": "Pabellón Monte, Santander",
-      "res": null,
-      "score": null
-    },
-    {
-      "id": "49484",
-      "season": "2026/27",
-      "team": "segunda",
-      "matchday": 9,
-      "date": "2026-12-12T18:45",
-      "timeKnown": true,
-      "home": false,
-      "rival": "CB Corrales",
-      "rivalFull": "TREFILERIAS QUIJANO C.B. CORRALES",
-      "rivalCrest": "data/crests/128.jpg",
-      "venue": "Pabellón Los Corrales, Los Corrales de Buelna",
       "res": null,
       "score": null
     },
