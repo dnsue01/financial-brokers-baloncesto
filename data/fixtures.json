@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:42:15.941Z",
+  "updated": "2026-12-09T11:40:14.509Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -546,21 +546,6 @@
       "score": null
     },
     {
-      "id": "48414",
-      "season": "2026/27",
-      "team": "primera",
-      "matchday": 10,
-      "date": "2026-12-19T18:30",
-      "timeKnown": true,
-      "home": false,
-      "rival": "Daygon",
-      "rivalFull": "CLÍNICA DENTAL MATESANZ DAYGON",
-      "rivalCrest": "data/crests/139.jpg",
-      "venue": "Pabellón Uco Lastra, Santander",
-      "res": null,
-      "score": null
-    },
-    {
       "id": "49491",
       "season": "2026/27",
       "team": "segunda",
@@ -572,6 +557,21 @@
       "rivalFull": "LA PAZ TVGA",
       "rivalCrest": "data/crests/189.jpg",
       "venue": "Pabellón María Pardo, Torrelavega",
+      "res": null,
+      "score": null
+    },
+    {
+      "id": "48414",
+      "season": "2026/27",
+      "team": "primera",
+      "matchday": 10,
+      "date": "2026-12-20T12:00",
+      "timeKnown": true,
+      "home": false,
+      "rival": "Daygon",
+      "rivalFull": "CLÍNICA DENTAL MATESANZ DAYGON",
+      "rivalCrest": "data/crests/139.jpg",
+      "venue": "Pabellón Numancia, Santander",
       "res": null,
       "score": null
     },
