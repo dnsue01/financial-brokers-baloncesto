@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:40:14.509Z",
+  "updated": "2026-12-12T09:44:32.912Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -211,6 +211,32 @@
         "us": false
       },
       {
+        "team": "4827",
+        "name": "Bezana",
+        "club": "190",
+        "pj": 8,
+        "g": 2,
+        "p": 6,
+        "pf": 583,
+        "pc": 629,
+        "pts": 10,
+        "crest": "data/crests/190.jpg",
+        "us": false
+      },
+      {
+        "team": "4747",
+        "name": "Astillero",
+        "club": "172",
+        "pj": 8,
+        "g": 2,
+        "p": 6,
+        "pf": 577,
+        "pc": 649,
+        "pts": 10,
+        "crest": "data/crests/172.png",
+        "us": false
+      },
+      {
         "team": "5002",
         "name": "Colindres",
         "club": "187",
@@ -224,19 +250,6 @@
         "us": false
       },
       {
-        "team": "4747",
-        "name": "Astillero",
-        "club": "172",
-        "pj": 7,
-        "g": 2,
-        "p": 5,
-        "pf": 508,
-        "pc": 567,
-        "pts": 9,
-        "crest": "data/crests/172.png",
-        "us": false
-      },
-      {
         "team": "4829",
         "name": "La Paz Torrelavega",
         "club": "189",
@@ -247,19 +260,6 @@
         "pc": 725,
         "pts": 9,
         "crest": "data/crests/189.jpg",
-        "us": false
-      },
-      {
-        "team": "4827",
-        "name": "Bezana",
-        "club": "190",
-        "pj": 7,
-        "g": 1,
-        "p": 6,
-        "pf": 501,
-        "pc": 560,
-        "pts": 8,
-        "crest": "data/crests/190.jpg",
         "us": false
       },
       {
