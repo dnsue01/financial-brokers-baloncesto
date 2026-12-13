@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:44:32.912Z",
+  "updated": "2026-12-13T04:38:53.248Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -27,6 +27,19 @@
   "standings": {
     "segunda": [
       {
+        "team": "4905",
+        "name": "Intermodal Sea Solutions",
+        "club": "203",
+        "pj": 9,
+        "g": 7,
+        "p": 2,
+        "pf": 711,
+        "pc": 558,
+        "pts": 16,
+        "crest": "data/crests/203.jpg",
+        "us": true
+      },
+      {
         "team": "5040",
         "name": "SPBasket Blanco",
         "club": "227",
@@ -38,19 +51,6 @@
         "pts": 15,
         "crest": "data/crests/227.jpg",
         "us": false
-      },
-      {
-        "team": "4905",
-        "name": "Intermodal Sea Solutions",
-        "club": "203",
-        "pj": 8,
-        "g": 6,
-        "p": 2,
-        "pf": 630,
-        "pc": 511,
-        "pts": 14,
-        "crest": "data/crests/203.jpg",
-        "us": true
       },
       {
         "team": "5003",
@@ -121,12 +121,12 @@
         "team": "4938",
         "name": "CB Corrales",
         "club": "128",
-        "pj": 8,
+        "pj": 9,
         "g": 1,
-        "p": 7,
-        "pf": 492,
-        "pc": 625,
-        "pts": 9,
+        "p": 8,
+        "pf": 539,
+        "pc": 706,
+        "pts": 10,
         "crest": "data/crests/128.jpg",
         "us": false
       }
@@ -136,12 +136,12 @@
         "team": "4861",
         "name": "CBT Torrelavega",
         "club": "110",
-        "pj": 8,
-        "g": 7,
+        "pj": 9,
+        "g": 8,
         "p": 1,
-        "pf": 716,
-        "pc": 523,
-        "pts": 15,
+        "pf": 805,
+        "pc": 585,
+        "pts": 17,
         "crest": "data/crests/110.png",
         "us": false
       },
@@ -149,12 +149,12 @@
         "team": "4980",
         "name": "Cantbasket 04",
         "club": "6",
-        "pj": 7,
-        "g": 7,
+        "pj": 8,
+        "g": 8,
         "p": 0,
-        "pf": 606,
-        "pc": 423,
-        "pts": 14,
+        "pf": 673,
+        "pc": 463,
+        "pts": 16,
         "crest": "data/crests/6.jpg",
         "us": false
       },
@@ -188,12 +188,12 @@
         "team": "4904",
         "name": "Financial Brokers",
         "club": "203",
-        "pj": 7,
+        "pj": 8,
         "g": 4,
-        "p": 3,
-        "pf": 517,
-        "pc": 488,
-        "pts": 11,
+        "p": 4,
+        "pf": 557,
+        "pc": 555,
+        "pts": 12,
         "crest": "data/crests/203.jpg",
         "us": true
       },
@@ -201,12 +201,12 @@
         "team": "5038",
         "name": "SPBasket Rosa",
         "club": "227",
-        "pj": 7,
+        "pj": 8,
         "g": 3,
-        "p": 4,
-        "pf": 499,
-        "pc": 470,
-        "pts": 10,
+        "p": 5,
+        "pf": 561,
+        "pc": 559,
+        "pts": 11,
         "crest": "data/crests/227.jpg",
         "us": false
       },
@@ -527,8 +527,8 @@
       "rivalFull": "TREFILERIAS QUIJANO C.B. CORRALES",
       "rivalCrest": "data/crests/128.jpg",
       "venue": "Pabellón Los Corrales, Los Corrales de Buelna",
-      "res": null,
-      "score": null
+      "res": "W",
+      "score": "47-81"
     },
     {
       "id": "48410",
@@ -542,8 +542,8 @@
       "rivalFull": "CANTBASKET04",
       "rivalCrest": "data/crests/6.jpg",
       "venue": "Pabellón Monte, Santander",
-      "res": null,
-      "score": null
+      "res": "L",
+      "score": "40-67"
     },
     {
       "id": "49491",
