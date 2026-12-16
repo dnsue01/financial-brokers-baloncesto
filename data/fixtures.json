@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:55:09.124Z",
+  "updated": "2026-12-16T08:41:25.267Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -66,15 +66,28 @@
         "us": false
       },
       {
+        "team": "4967",
+        "name": "La Paz Torrelavega",
+        "club": "189",
+        "pj": 9,
+        "g": 5,
+        "p": 4,
+        "pf": 544,
+        "pc": 561,
+        "pts": 14,
+        "crest": "data/crests/189.jpg",
+        "us": false
+      },
+      {
         "team": "5006",
         "name": "Daygon U50",
         "club": "139",
-        "pj": 8,
+        "pj": 9,
         "g": 4,
-        "p": 4,
-        "pf": 549,
-        "pc": 535,
-        "pts": 12,
+        "p": 5,
+        "pf": 599,
+        "pc": 591,
+        "pts": 13,
         "crest": "data/crests/139.jpg",
         "us": false
       },
@@ -89,19 +102,6 @@
         "pc": 621,
         "pts": 12,
         "crest": "data/crests/212.png",
-        "us": false
-      },
-      {
-        "team": "4967",
-        "name": "La Paz Torrelavega",
-        "club": "189",
-        "pj": 8,
-        "g": 4,
-        "p": 4,
-        "pf": 488,
-        "pc": 511,
-        "pts": 12,
-        "crest": "data/crests/189.jpg",
         "us": false
       },
       {
