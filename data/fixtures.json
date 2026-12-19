@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:41:25.267Z",
+  "updated": "2026-12-19T21:28:12.548Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -30,12 +30,12 @@
         "team": "5040",
         "name": "SPBasket Blanco",
         "club": "227",
-        "pj": 9,
-        "g": 8,
+        "pj": 10,
+        "g": 9,
         "p": 1,
-        "pf": 737,
-        "pc": 619,
-        "pts": 17,
+        "pf": 814,
+        "pc": 685,
+        "pts": 19,
         "crest": "data/crests/227.jpg",
         "us": false
       },
@@ -43,12 +43,12 @@
         "team": "4905",
         "name": "Intermodal Sea Solutions",
         "club": "203",
-        "pj": 9,
-        "g": 7,
+        "pj": 10,
+        "g": 8,
         "p": 2,
-        "pf": 711,
-        "pc": 558,
-        "pts": 16,
+        "pf": 795,
+        "pc": 623,
+        "pts": 18,
         "crest": "data/crests/203.jpg",
         "us": true
       },
@@ -56,12 +56,12 @@
         "team": "5003",
         "name": "King's Santander U22",
         "club": "139",
-        "pj": 9,
+        "pj": 10,
         "g": 5,
-        "p": 4,
-        "pf": 742,
-        "pc": 709,
-        "pts": 14,
+        "p": 5,
+        "pf": 808,
+        "pc": 786,
+        "pts": 15,
         "crest": "data/crests/139.jpg",
         "us": false
       },
@@ -69,12 +69,12 @@
         "team": "4967",
         "name": "La Paz Torrelavega",
         "club": "189",
-        "pj": 9,
+        "pj": 10,
         "g": 5,
-        "p": 4,
-        "pf": 544,
-        "pc": 561,
-        "pts": 14,
+        "p": 5,
+        "pf": 609,
+        "pc": 645,
+        "pts": 15,
         "crest": "data/crests/189.jpg",
         "us": false
       },
@@ -92,6 +92,19 @@
         "us": false
       },
       {
+        "team": "5021",
+        "name": "Ribamontán al Mar",
+        "club": "125",
+        "pj": 10,
+        "g": 3,
+        "p": 7,
+        "pf": 677,
+        "pc": 817,
+        "pts": 13,
+        "crest": "data/crests/125.jpg",
+        "us": false
+      },
+      {
         "team": "4874",
         "name": "Castrobasket",
         "club": "212",
@@ -105,28 +118,15 @@
         "us": false
       },
       {
-        "team": "5021",
-        "name": "Ribamontán al Mar",
-        "club": "125",
-        "pj": 9,
-        "g": 3,
-        "p": 6,
-        "pf": 614,
-        "pc": 751,
-        "pts": 12,
-        "crest": "data/crests/125.jpg",
-        "us": false
-      },
-      {
         "team": "4938",
         "name": "CB Corrales",
         "club": "128",
-        "pj": 9,
-        "g": 1,
+        "pj": 10,
+        "g": 2,
         "p": 8,
-        "pf": 539,
-        "pc": 706,
-        "pts": 10,
+        "pf": 605,
+        "pc": 769,
+        "pts": 12,
         "crest": "data/crests/128.jpg",
         "us": false
       }
@@ -557,8 +557,8 @@
       "rivalFull": "LA PAZ TVGA",
       "rivalCrest": "data/crests/189.jpg",
       "venue": "Pabellón María Pardo, Torrelavega",
-      "res": null,
-      "score": null
+      "res": "W",
+      "score": "65-84"
     },
     {
       "id": "48414",
