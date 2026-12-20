@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:28:12.548Z",
+  "updated": "2026-12-20T12:35:37.520Z",
   "season": "2026/27",
   "teams": {
     "segunda": {
@@ -53,6 +53,19 @@
         "us": true
       },
       {
+        "team": "5006",
+        "name": "Daygon U50",
+        "club": "139",
+        "pj": 10,
+        "g": 5,
+        "p": 5,
+        "pf": 668,
+        "pc": 642,
+        "pts": 15,
+        "crest": "data/crests/139.jpg",
+        "us": false
+      },
+      {
         "team": "5003",
         "name": "King's Santander U22",
         "club": "139",
@@ -79,16 +92,16 @@
         "us": false
       },
       {
-        "team": "5006",
-        "name": "Daygon U50",
-        "club": "139",
-        "pj": 9,
-        "g": 4,
-        "p": 5,
-        "pf": 599,
-        "pc": 591,
+        "team": "4874",
+        "name": "Castrobasket",
+        "club": "212",
+        "pj": 10,
+        "g": 3,
+        "p": 7,
+        "pf": 681,
+        "pc": 690,
         "pts": 13,
-        "crest": "data/crests/139.jpg",
+        "crest": "data/crests/212.png",
         "us": false
       },
       {
@@ -102,19 +115,6 @@
         "pc": 817,
         "pts": 13,
         "crest": "data/crests/125.jpg",
-        "us": false
-      },
-      {
-        "team": "4874",
-        "name": "Castrobasket",
-        "club": "212",
-        "pj": 9,
-        "g": 3,
-        "p": 6,
-        "pf": 630,
-        "pc": 621,
-        "pts": 12,
-        "crest": "data/crests/212.png",
         "us": false
       },
       {
